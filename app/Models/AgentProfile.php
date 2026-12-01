@@ -5,6 +5,8 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
 class AgentProfile extends Model
 {
     protected $fillable = [
@@ -37,4 +39,10 @@ class AgentProfile extends Model
         return $this->kyc_nid && $this->kyc_selfie
             && $this->kyc_references && $this->kyc_training;
     }
+    
+
+public function works(): HasMany
+{
+    return $this->hasMany(Work::class, 'agent_id');
+}
 }
