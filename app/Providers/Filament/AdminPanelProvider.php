@@ -38,8 +38,9 @@ class AdminPanelProvider extends PanelProvider
             ])
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
             ->widgets([
-                AccountWidget::class,
-                FilamentInfoWidget::class,
+                // নিচের দুটি লাইন যোগ করুন
+                \App\Filament\Widgets\StatsOverviewWidget::class,
+                \App\Filament\Widgets\WorksChart::class,
             ])
             ->middleware([
                 EncryptCookies::class,
