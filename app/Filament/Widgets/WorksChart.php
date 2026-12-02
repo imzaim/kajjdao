@@ -9,6 +9,7 @@ class WorksChart extends ChartWidget
 {
     // ⚠️ 'static' শব্দটি সরানো হয়েছে — এটাই মূল সমাধান
     protected ?string $heading = 'গত ৭ দিনের কাজ';
+    protected static ?int $sort = 7;
 
     protected function getData(): array
     {

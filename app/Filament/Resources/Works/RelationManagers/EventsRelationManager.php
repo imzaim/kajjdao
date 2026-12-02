@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Filament\Resources\Works\WorkResource\RelationManagers;
+namespace App\Filament\Resources\Works\RelationManagers;
 
 use Filament\Resources\RelationManagers\RelationManager;
 use Filament\Tables\Table;

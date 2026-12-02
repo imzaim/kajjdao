@@ -10,6 +10,7 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class StatsOverviewWidget extends BaseWidget
 {
+    protected static ?int $sort = 2;
     protected function getStats(): array
     {
         // মোট আয় হিসাব করা (যেখানে পেমেন্ট সম্পন্ন হয়েছে)

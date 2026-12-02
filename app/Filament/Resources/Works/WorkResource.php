@@ -23,7 +23,7 @@ use Filament\Actions\DeleteAction;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 
-use App\Filament\Resources\Works\WorkResource\RelationManagers\EventsRelationManager;
+use App\Filament\Resources\Works\RelationManagers\EventsRelationManager;
 
 class WorkResource extends Resource
 {

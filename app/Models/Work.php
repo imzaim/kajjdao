@@ -63,4 +63,9 @@ class Work extends Model
     {
         return $this->getServiceTotal() + $this->product_cost;
     }
+
+public function disputes(): \Illuminate\Database\Eloquent\Relations\HasMany
+{
+    return $this->hasMany(Dispute::class);
+}
 }
